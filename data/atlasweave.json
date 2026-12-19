@@ -1,0 +1,124 @@
+{
+  "plugin": {
+    "totalDownloads": 45,
+    "stargazers": 0,
+    "createdAt": "2026-11-07T19:36:08Z",
+    "latestReleaseAt": "2026-12-18T23:20:39Z",
+    "lastCommitDate": "2026-12-19T01:23:29Z",
+    "commitCountInLast24Months": 24,
+    "totalReleases": 12,
+    "releases": [
+      {
+        "publishedAt": "2026-11-07T20:26:51Z",
+        "downloads": 2
+      },
+      {
+        "publishedAt": "2026-11-07T22:45:09Z",
+        "downloads": 2
+      },
+      {
+        "publishedAt": "2026-11-08T01:29:41Z",
+        "downloads": 3
+      },
+      {
+        "publishedAt": "2026-11-08T01:59:18Z",
+        "downloads": 1
+      },
+      {
+        "publishedAt": "2026-11-08T18:42:47Z",
+        "downloads": 2
+      },
+      {
+        "publishedAt": "2026-11-22T17:12:35Z",
+        "downloads": 2
+      },
+      {
+        "publishedAt": "2026-11-25T19:09:05Z",
+        "downloads": 2
+      },
+      {
+        "publishedAt": "2026-12-02T16:52:27Z",
+        "downloads": 2
+      },
+      {
+        "publishedAt": "2026-12-17T17:08:40Z",
+        "downloads": 10
+      },
+      {
+        "publishedAt": "2026-12-17T23:53:00Z",
+        "downloads": 10
+      },
+      {
+        "publishedAt": "2026-12-18T18:38:23Z",
+        "downloads": 2
+      },
+      {
+        "publishedAt": "2026-12-18T23:20:39Z",
+        "downloads": 7
+      }
+    ],
+    "openIssues": [],
+    "closedIssues": [],
+    "openPRs": [
+      {
+        "createdAt": "2026-12-12T01:23:11Z"
+      }
+    ],
+    "closedPRs": [
+      {
+        "createdAt": "2026-11-07T19:36:50Z",
+        "closedAt": "2026-11-25T17:23:42Z"
+      },
+      {
+        "createdAt": "2026-11-07T19:36:53Z",
+        "closedAt": "2026-11-25T17:23:45Z"
+      },
+      {
+        "createdAt": "2026-11-07T19:36:57Z",
+        "closedAt": "2026-11-25T17:23:48Z"
+      },
+      {
+        "createdAt": "2026-11-07T19:36:59Z",
+        "closedAt": "2026-11-25T17:23:51Z"
+      },
+      {
+        "createdAt": "2026-11-07T19:37:12Z",
+        "closedAt": "2026-11-25T17:23:54Z"
+      },
+      {
+        "createdAt": "2026-11-07T19:37:26Z",
+        "closedAt": "2026-11-25T17:23:58Z"
+      },
+      {
+        "createdAt": "2026-11-07T19:37:34Z",
+        "closedAt": "2026-11-25T17:22:58Z"
+      },
+      {
+        "createdAt": "2026-11-07T19:37:45Z",
+        "closedAt": "2026-11-25T17:22:58Z"
+      },
+      {
+        "createdAt": "2026-11-07T19:37:54Z",
+        "closedAt": "2026-11-25T17:24:00Z"
+      },
+      {
+        "createdAt": "2026-11-25T17:24:22Z",
+        "closedAt": "2026-11-25T17:28:04Z"
+      },
+      {
+        "createdAt": "2026-11-28T01:23:23Z",
+        "closedAt": "2026-12-02T16:54:11Z"
+      },
+      {
+        "createdAt": "2026-12-02T16:54:18Z",
+        "closedAt": "2026-12-05T01:23:15Z"
+      },
+      {
+        "createdAt": "2026-12-05T01:23:30Z",
+        "closedAt": "2026-12-12T01:22:51Z"
+      }
+    ],
+    "mergedPRs": []
+  },
+  "now": "2026-12-19T02:55:42.471Z"
+}

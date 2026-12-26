@@ -1,0 +1,23 @@
+{
+  "plugin": {
+    "totalDownloads": 134,
+    "stargazers": 1,
+    "createdAt": "2026-10-26T22:10:25Z",
+    "latestReleaseAt": "2026-10-26T22:17:22Z",
+    "lastCommitDate": "2026-10-26T22:27:57Z",
+    "commitCountInLast24Months": 12,
+    "totalReleases": 1,
+    "releases": [
+      {
+        "publishedAt": "2026-10-26T22:17:22Z",
+        "downloads": 134
+      }
+    ],
+    "openIssues": [],
+    "closedIssues": [],
+    "openPRs": [],
+    "closedPRs": [],
+    "mergedPRs": []
+  },
+  "now": "2026-12-26T03:38:15.277Z"
+}

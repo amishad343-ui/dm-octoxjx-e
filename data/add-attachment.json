@@ -1,0 +1,88 @@
+{
+  "plugin": {
+    "totalDownloads": 2159,
+    "stargazers": 1,
+    "createdAt": "2026-07-14T08:22:38Z",
+    "latestReleaseAt": "2026-12-24T01:01:44Z",
+    "lastCommitDate": "2026-12-24T01:01:18Z",
+    "commitCountInLast24Months": 39,
+    "totalReleases": 15,
+    "releases": [
+      {
+        "publishedAt": "2026-07-14T09:08:55Z",
+        "downloads": 25
+      },
+      {
+        "publishedAt": "2026-07-30T10:48:09Z",
+        "downloads": 2
+      },
+      {
+        "publishedAt": "2026-07-30T10:52:17Z",
+        "downloads": 154
+      },
+      {
+        "publishedAt": "2026-08-06T10:52:32Z",
+        "downloads": 172
+      },
+      {
+        "publishedAt": "2026-08-06T10:57:33Z",
+        "downloads": 152
+      },
+      {
+        "publishedAt": "2026-08-06T11:05:04Z",
+        "downloads": 154
+      },
+      {
+        "publishedAt": "2026-08-06T11:16:12Z",
+        "downloads": 176
+      },
+      {
+        "publishedAt": "2026-08-24T12:04:35Z",
+        "downloads": 200
+      },
+      {
+        "publishedAt": "2026-09-12T07:47:00Z",
+        "downloads": 154
+      },
+      {
+        "publishedAt": "2026-09-12T08:17:08Z",
+        "downloads": 181
+      },
+      {
+        "publishedAt": "2026-09-14T07:29:57Z",
+        "downloads": 152
+      },
+      {
+        "publishedAt": "2026-09-14T07:34:05Z",
+        "downloads": 387
+      },
+      {
+        "publishedAt": "2026-11-08T22:18:09Z",
+        "downloads": 218
+      },
+      {
+        "publishedAt": "2026-12-24T00:48:53Z",
+        "downloads": 4
+      },
+      {
+        "publishedAt": "2026-12-24T01:01:44Z",
+        "downloads": 28
+      }
+    ],
+    "openIssues": [],
+    "closedIssues": [],
+    "openPRs": [],
+    "closedPRs": [],
+    "mergedPRs": [
+      {
+        "createdAt": "2026-12-24T00:28:44Z",
+        "mergedAt": "2026-12-24T00:34:56Z"
+      },
+      {
+        "createdAt": "2026-12-24T00:29:10Z",
+        "mergedAt": "2026-12-24T00:32:15Z"
+      }
+    ]
+  },
+  "now": "2026-12-26T03:27:46.373Z"
+}

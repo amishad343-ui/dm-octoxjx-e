@@ -1,0 +1,90 @@
+{
+  "plugin": {
+    "totalDownloads": 76,
+    "stargazers": 2,
+    "createdAt": "2026-12-20T03:49:37Z",
+    "latestReleaseAt": "2027-01-01T11:28:44Z",
+    "lastCommitDate": "2027-01-01T11:28:40Z",
+    "commitCountInLast24Months": 54,
+    "totalReleases": 16,
+    "releases": [
+      {
+        "publishedAt": "2026-12-20T03:57:03Z",
+        "downloads": 1
+      },
+      {
+        "publishedAt": "2026-12-20T04:25:55Z",
+        "downloads": 2
+      },
+      {
+        "publishedAt": "2026-12-20T04:45:03Z",
+        "downloads": 21
+      },
+      {
+        "publishedAt": "2026-12-21T11:46:14Z",
+        "downloads": 1
+      },
+      {
+        "publishedAt": "2026-12-21T11:57:14Z",
+        "downloads": 1
+      },
+      {
+        "publishedAt": "2026-12-21T12:05:35Z",
+        "downloads": 1
+      },
+      {
+        "publishedAt": "2026-12-21T12:09:30Z",
+        "downloads": 1
+      },
+      {
+        "publishedAt": "2026-12-21T12:14:47Z",
+        "downloads": 1
+      },
+      {
+        "publishedAt": "2026-12-21T12:17:28Z",
+        "downloads": 1
+      },
+      {
+        "publishedAt": "2026-12-21T12:19:17Z",
+        "downloads": 1
+      },
+      {
+        "publishedAt": "2026-12-21T12:25:01Z",
+        "downloads": 32
+      },
+      {
+        "publishedAt": "2027-01-01T03:35:09Z",
+        "downloads": 1
+      },
+      {
+        "publishedAt": "2027-01-01T03:36:37Z",
+        "downloads": 2
+      },
+      {
+        "publishedAt": "2027-01-01T04:47:44Z",
+        "downloads": 1
+      },
+      {
+        "publishedAt": "2027-01-01T10:54:39Z",
+        "downloads": 2
+      },
+      {
+        "publishedAt": "2027-01-01T11:28:44Z",
+        "downloads": 7
+      }
+    ],
+    "openIssues": [],
+    "closedIssues": [
+      {
+        "originalLabel": "bug",
+        "reason": "completed",
+        "createdAt": "2026-12-24T02:43:35Z",
+        "closedAt": "2027-01-01T10:54:50Z"
+      }
+    ],
+    "openPRs": [],
+    "closedPRs": [],
+    "mergedPRs": []
+  },
+  "now": "2027-01-02T03:44:45.691Z"
+}
